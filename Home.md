@@ -1,4 +1,4 @@
-# IntQ wiki.
+# IntQ wiki
 
 Unread changes:
 

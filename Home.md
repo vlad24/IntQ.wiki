@@ -1,5 +1,6 @@
 IntQ wiki.
 
 Unread changes:
-Wiki -> Added API.
-Wikw -> Added model.
+
+* Wiki -> Added API.
+* Wiki -> Added model.
